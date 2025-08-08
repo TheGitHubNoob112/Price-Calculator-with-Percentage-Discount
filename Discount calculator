@@ -1,0 +1,11 @@
+price=int(input('Enter Price: '))
+discount=int(input('Enter Discount:'))
+
+#Convert int value into %
+new_discount= discount/100
+#calculate discounted price
+discount_amount= price*new_discount
+new_price=price - discount_amount
+
+#declare discounted price
+print(new_price)
